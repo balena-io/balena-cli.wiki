@@ -29,3 +29,9 @@ These are changes to the printed CLI output that may break scripts that parse it
 * The `--logs` option of the `build` and `deploy` commands is now the default behavior, revealing build logs by default (for example, the output of RUN commands in a Dockerfile). Many users would not realise the option existed and, without specifying it, would struggle to debug or fix issues in their projects, and would eventually contact balena's support team. A `--nologs` option was added in case it is desirable to reduce build output verbosity.
 
 * This one was released shortly before v12 (v11.35.17), but worth mentioning here: the 4 `public-url` commands (`device public-url enable`, `device public-url disable`, `device public-url status` and `device public-url`) were consolidated in one: `device public-url`, with corresponding command-line options. It is not a breaking change because the old syntax is still supported, although `balena help device public-url` documents the new syntax only. (This change was made mainly to accommodate the CLI's under-the-hood migration to the `oclif` framework.)
+
+## ChangeLog
+
+The full ChangeLog with commit messages is at: https://github.com/balena-io/balena-cli/blob/master/CHANGELOG.md
+
+Note that we were using "feature switches" to incrementally merge several of the v12 changes listed above, and for this reason several of them are listed under late v11 versions in the ChangeLog. Look for commit messages including the "v12 preparations" prefix.
