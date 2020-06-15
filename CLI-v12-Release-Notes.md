@@ -34,4 +34,4 @@ These are changes to the printed CLI output that may break scripts that parse it
 
 The full ChangeLog with commit messages is at: https://github.com/balena-io/balena-cli/blob/master/CHANGELOG.md
 
-Note that we were using "feature switches" to incrementally merge several of the v12 changes listed above, and for this reason several of them are listed under late v11 versions in the ChangeLog. Look for commit messages including the "v12 preparations" prefix.
+Note that we were using "feature switches" to incrementally merge several of the v12 changes listed above, and for this reason several of them are listed under late v11 versions in the ChangeLog. (The code was merged but the features were dormant and "turned on" by the v12.0.0 release.) Look for commit messages including the "v12 preparations" prefix.
