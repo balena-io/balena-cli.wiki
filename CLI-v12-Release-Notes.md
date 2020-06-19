@@ -8,7 +8,9 @@
 
 * Relevant to the [npm installation method](https://github.com/balena-io/balena-cli/blob/master/INSTALL.md#npm-installation): Node.js v8 is no longer supported ([its end-of-life was a while ago](https://nodejs.org/en/about/releases/)). Node.js v10 and v12 are fully supported. Node.js v14 is partially supported. Full support for Node.js v14 is expected in a later minor balena CLI release.
 
-* Relevant on Windows: the `--convert-eol` option of the `push`/`build`/`deploy` commands is now the default behavior, automatically converting end-of-line characters (CRLF → LF) rather than simply warning about it. A `--noconvert-eol` option was added to disable the feature if required.
+* Relevant on Windows: The `--convert-eol` option of the `push`/`build`/`deploy` commands is now the default behavior, automatically converting end-of-line characters (CRLF → LF) rather than simply warning about it. A `--noconvert-eol` option was added to disable the feature if required.
+
+* `push`/`build`/`deploy` commands: A project validation check was promoted from warning to error. The error is issued if a `docker-compose.yml` file exists in the parent folder to the project source folder, but not in the source folder itself. It can be disabled with the `--noparent-check` option. This check was introduced thanks to feedback on the common mistake of running the `push`/`build`/`deploy` commands on a project's service subdirectory (where dev activity is concentrated).
 
 ## Output breaking changes
 
@@ -21,8 +23,6 @@ These are changes to the printed CLI output that may break scripts that parse it
 * The `apps` command now displays the SLUG column by default. There is a `--json` option which is preferable for scripting.
 
 * The `tags` command no longer displays the ID column. This is part of an effort towards moving away from database IDs in favor of UUIDs or other unique identifiers. The tags can be identified by a combination of tag key and application / device / release identifier.
-
-* The `push`/`build`/`deploy` commands have a project folder validation check regarding the existence of a `docker-compose.yml` file in the parent folder of the specified project source folder (usually `'.'`), but not in the project's source folder itself. This check already existed, but was promoted from warning to error. It can be disabled with the `--noparent-check` option if needed. This check was introduced thanks to feedback, regarding the common mistake of running the push/build/deploy commands at a project's service subdirectory (where dev activity is concentrated).
 
 * The common error message of several CLI commands when the user is not logged in, but needs to be, was reworded to a more succinct single-line message: `Login required: use the "balena login" command to log in`
 
