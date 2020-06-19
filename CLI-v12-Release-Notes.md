@@ -4,10 +4,9 @@
 
 * Relevant to the [npm installation method](https://github.com/balena-io/balena-cli/blob/master/INSTALL.md#npm-installation): Node.js v8 is no longer supported ([its end-of-life was a while ago](https://nodejs.org/en/about/releases/)). Node.js v10 and v12 are fully supported. Node.js v14 is partially supported. Full support for Node.js v14 is expected in a later minor balena CLI release.
 
-* The `--nogitignore` option of the `push`/`build`/`deploy` commands (introduced in CLI v11.34.0) is now the default behavior even if the option is not specified. If your project relied on `.gitignore` files to prevent the balena CLI from sending listed files to the balenaCloud builder or local Docker/balenaEngine daemon, please move the relevant patterns to a `.dockerignore` file at the root of the project. See `balena help push` or the [online reference](https://www.balena.io/docs/reference/balena-cli/#push-applicationordevice) for more details.
-  * ***Update:*** CLI v12.1.0 adds a `--gitignore` (`-g`) option for v11 compatibility, if you need it until your project can be adapted. It will be removed in CLI v13.
-  * See also issue [#1870 Consider a .dockerignore file per service for docker-compose compatibility](https://github.com/balena-io/balena-cli/issues/1870)
-
+* The `--nogitignore` option of the `push`/`build`/`deploy` commands (introduced in CLI v11.34.0) is now the default behavior even if the option is not specified. If your project relied on `.gitignore` files to prevent the balena CLI from sending listed files to the balenaCloud builder or local Docker/balenaEngine daemon, please move the relevant patterns to a `.dockerignore` file **at the root of the project.** See `balena help push` or the [online reference](https://www.balena.io/docs/reference/balena-cli/#push-applicationordevice) for more details.
+  * For a microservices / multicontainer application, note that only one `.dockerignore` file is taken into account at the project root: at the same level as the `docker-compose.yml` file. See also issue [#1870 Consider a .dockerignore file per service for docker-compose compatibility](https://github.com/balena-io/balena-cli/issues/1870)
+  * CLI v12.1.0 adds a `--gitignore` (`-g`) option for v11 compatibility, if you need it until your project can be adapted. It will be removed in CLI v13.
 
 * Relevant on Windows: the `--convert-eol` option of the `push`/`build`/`deploy` commands is now the default behavior, automatically converting end-of-line characters (CRLF → LF) rather than simply warning about it. A `--noconvert-eol` option was added to disable the feature if required.
 
