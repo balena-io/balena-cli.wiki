@@ -1,5 +1,5 @@
 
-Balena 'Applications' are being renamed to 'Fleets' in order to better match the concept of a set of devices -- a fleet -- running a user's application. The full story and its ramifications are further explored in [our blog post](https://www.balena.io/blog/the-road-to-multi-app-transitioning-balenacloud-applications-to-fleets/).
+Balena 'Applications' are being renamed to 'Fleets' in order to better match the concept of a set of devices -- a fleet -- running a user's application. Read more in [our blog post](https://www.balena.io/blog/the-road-to-multi-app-transitioning-balenacloud-applications-to-fleets/).
 
 This wiki page focuses on how the renaming affects the balena CLI, and what you need to do to adapt any scripts written around it.
 
