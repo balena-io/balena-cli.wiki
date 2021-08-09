@@ -70,7 +70,7 @@ The renaming will happen in two stages. The balena CLI is currently at major [se
 
 This stage is substantially backwards compatible. Upgrading the CLI from earlier v12 versions to version 12.45.0 should not normally break scripts written around the balena CLI, except possibly in circumstances where a fake interactive terminal is attached to `stderr` or specific error messages are parsed, and depending on script logic. In this stage:
 
-* New commands such as `'balena fleets'` or `'balena fleet <name>'` become available, with the same syntax and functionality as the respective app(s) commands.
+* New commands such as `'balena fleets'` or `'balena fleet <name>'` become available, with the same syntax and functionality as the respective `'app(s)'` commands.
 * The `'--fleet'` option is added alongside the `'--application'` option for the relevant commands, and either option may be used.
 * If [stderr](https://en.wikipedia.org/wiki/Standard_streams) is attached to an interactive terminal ([process.stderr.isTTY](https://nodejs.org/docs/latest-v12.x/api/process.html#process_a_note_on_process_i_o) is true) and the `'app(s)'` or `'--application'` commands/options are used, a warning message is printed to `stderr` to warn and advise users of the changes. Scripts parsing CLI output should not see this message, and therefore not break, because `isTTY` is normally false when the CLI output is piped in shell scripts, or consumed from a child process. However, if an interactive TTY is programmatically attached to `stderr`, scripts may require adjustment, depending on script logic.
 * The name of column/row headers and JSON object properties in the balena CLI output (as per tables above) will not change, unless:
@@ -92,4 +92,4 @@ balena CLI version 13.0.0 is still under development and a separate 'release not
 ## FAQ
 
 * Breaking changes have a cost. Why are these changes needed?  
-These breaking changes are necessary so that we can, in the future (perhaps in CLI v14), re-introduce the `'app(s)'` commands and options with a new concept and data model of 'app', to support a "multi app" feature where multiple apps, including balenaHub apps, can be simultaneous deployed to a fleet of devices.
+These breaking changes are necessary so that we can, in the future (perhaps in CLI v14), re-introduce the `'app(s)'` commands and options with a new concept and data model of 'app', to support a "multi app" feature where multiple apps, including balenaHub apps, can be simultaneously deployed to a fleet of devices.
