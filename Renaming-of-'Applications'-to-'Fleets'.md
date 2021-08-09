@@ -1,5 +1,5 @@
 
-Balena 'Applications' are being renamed to 'Fleets' in order to better match the concept of a set of devices -- a fleet -- running a user's application, and in preparation for a "multi app" feature that will allow multiple 'apps' to be simultaneously deployed to a fleet, including [balenaHub apps](https://hub.balena.io/). The full story and its ramifications are further explored in a blog post: `<Insert blog link here>`
+Balena 'Applications' are being renamed to 'Fleets' in order to better match the concept of a set of devices -- a fleet -- running a user's application. The full story and its ramifications are further explored in [our blog post](https://www.balena.io/blog/the-road-to-multi-app-transitioning-balenacloud-applications-to-fleets/).
 
 This wiki page focuses on how the renaming affects the balena CLI, and what you need to do to adapt any scripts written around it.
 
@@ -92,4 +92,4 @@ balena CLI version 13.0.0 is still under development and a separate 'release not
 ## FAQ
 
 * Breaking changes have a cost. Why are these changes needed?  
-These breaking changes are necessary so that we can, in the future (perhaps in CLI v14), re-introduce the `'app(s)'` commands and options with a new concept and data model of 'app', to support a "multi app" feature where multiple apps, including balenaHub apps, can be simultaneously deployed to a fleet of devices.
+These breaking changes are necessary in order to unify the terminology we use across the entire balena product surface, to create a more cohesive experience where the same objects are referred to using identical terms no matter where you interact with them. Read more in [our blog post](https://www.balena.io/blog/the-road-to-multi-app-transitioning-balenacloud-applications-to-fleets/).
