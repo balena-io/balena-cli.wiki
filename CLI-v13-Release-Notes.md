@@ -14,7 +14,7 @@
 * `balena devices supported`: The deprecated `--verbose` and `--discontinued` options were removed.
 * `balena envs`: The deprecated `--all` and `--verbose` options were removed.
 * `balena fleets`: The deprecated `--verbose` option was removed.
-
+* `balena os configure`: The deprecated `--device-api-key` option was removed.
 
 ## Output format changes
 
