@@ -11,6 +11,7 @@
 * `balena build / deploy / push`:
   * The deprecated `--gitignore` and `--nogitignore` options were removed. See `balena help build / deploy / push` for more details.
   * The deprecated `--convert-eol` option was removed.
+* `balena devices supported`: The deprecated `--verbose` and `--discontinued` options were removed.
 * `balena envs`: The deprecated `--all` and `--verbose` options were removed.
 * `balena fleets`: The deprecated `--verbose` option was removed.
 
