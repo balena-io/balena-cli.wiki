@@ -8,10 +8,9 @@
 
 * The `--gitignore` and `--nogitignore` options of the `push`/`build`/`deploy` commands have been removed. Their use was already deprecated for more than a year in balena CLI v12. The balena CLI disregards `.gitgnore` files, but takes into account `.dockerignore` files. See `balena help push` for more details.
 
-
 * The `-a`, `--app` or `--application` options of several commands have been replaced with `-f` or `--fleet`. Already for several months, CLI v12 had been printing a warning message if the former options were used instead of the latter. This is related to the platform-wide renaming of "applications" to "fleets". Check the full list of affected CLI commands and more details at [Renaming of Applications to Fleets](Renaming-of-Applications-to-Fleets).
 
-
+* The deprecated, no-op `--all` option of `balena envs` was removed.
 
 ## Output format changes
 
