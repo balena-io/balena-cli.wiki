@@ -11,6 +11,7 @@
 * The `-a`, `--app` or `--application` options of several commands have been replaced with `-f` or `--fleet`. Already for several months, CLI v12 had been printing a warning message if the former options were used instead of the latter. This is related to the platform-wide renaming of "applications" to "fleets". Check the full list of affected CLI commands and more details at [Renaming of Applications to Fleets](Renaming-of-Applications-to-Fleets).
 
 * `balena envs`: The deprecated `--all` and `--verbose` options were removed.
+* `balena fleets`: The deprecated `--verbose` option was removed.
 
 ## Output format changes
 
