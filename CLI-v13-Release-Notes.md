@@ -18,6 +18,7 @@
 
 * The word 'App' or 'Application' (and case variations) was renamed 'Fleet' in the column headers of commands that produce tabular output. Check the full list of affected CLI commands and more details at [Renaming of Applications to Fleets](Renaming-of-Applications-to-Fleets).
 
+* The `balena envs` command now prints fleet slugs in the format `'org/name'` rather than just the fleet name, to reduce ambiguity.
 
 ## ChangeLog
 
