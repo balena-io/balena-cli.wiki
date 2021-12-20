@@ -11,16 +11,23 @@
 * `balena build / deploy / push`:
   * The deprecated `--gitignore` and `--nogitignore` options were removed. See `balena help build / deploy / push` for more details.
   * The deprecated `--convert-eol` option was removed.
+
 * `balena devices supported`: The deprecated `--verbose` and `--discontinued` options were removed.
+
 * `balena envs`: The deprecated `--all` and `--verbose` options were removed.
+
 * `balena fleets`: The deprecated `--verbose` option was removed.
+
 * `balena os configure`: The deprecated `--device-api-key` option was removed.
 
 ## Output format changes
 
 * `balena devices`: the JSON property `'application_name'` or `'fleet_name'` was renamed to `'fleet'` AND its contents is now the fleet slug in the format `'organization/fleetName'` rather than just the fleet name without the organization.
+
 * `balena envs`: the JSON property `'appName'` or `'fleetName'` was renamed to `'fleet'` AND its contents is now the fleet slug in the format `'organization/fleetName'` rather than just the fleet name without the organization.
+
 * `balena fleet create`: the fleet's numeric database ID is no longer printed in the confirmation message, only the fleet's slug and default device type.
+
 * The word 'App' or 'Application' (and case variations) was renamed 'Fleet' in the column headers of commands that produce tabular output. Check the full list of affected CLI commands and more details at [Renaming of Applications to Fleets](Renaming-of-Applications-to-Fleets).
 
 ## ChangeLog
