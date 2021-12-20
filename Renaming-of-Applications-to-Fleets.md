@@ -51,14 +51,14 @@ Similarly, the `'-a'` single-character option will be renamed to `'-f'`.
 
 Regarding the output printed by some commands:
 
-Command | Column/row header | JSON (CLI v12 with --v13 flag) | JSON (CLI v13)
+Command | Column/row header | JSON (CLI v12 with --v13 flag) | JSON (CLI v13)\*
 --- | --- | --- | ---
 `balena apps` → `fleets` | `APP NAME` → `NAME` | N/A | N/A
 `balena envs` | `APPLICATION` → `FLEET` | `appName` → `fleetName` | `fleetName` → `fleet`
 `balena devices` | `APPLICATION NAME` → `FLEET` | `application_name` → `fleet_name` | `fleet_name` → `fleet`
 `balena device` | `APPLICATION NAME` → `FLEET` | N/A | N/A
 
-**UPDATE:** In balena CLI v13, `fleetName` was further renamed `fleet` because the contents became the fleet slug in the format `'organization/fleetName'` rather than just the fleet's name without the organization. Sorry 
+\* **UPDATE:** In balena CLI v13, `fleetName` or `fleet_name` were further renamed `fleet` because the field contents also changed to become the fleet slug in the format `'organization/fleetName'` rather than just the fleet's name without the organization. This was done because the fleet name on its own may be ambiguous and produce runtime errors if a public fleet exists with the same name, or if you are invited to join another organization that also has a fleet with the same name.
 
 > ⚠ Note  
 > (1) References to `'app'` or `'application'` (and capitalized variants) will be renamed to `'fleet'` in error messages as well, and this will affect more commands than the ones listed in these tables.  
