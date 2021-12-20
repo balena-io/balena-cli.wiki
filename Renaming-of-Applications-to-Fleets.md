@@ -51,12 +51,14 @@ Similarly, the `'-a'` single-character option will be renamed to `'-f'`.
 
 Regarding the output printed by some commands:
 
-Command | Output column/row header | Output JSON property
---- | --- | ---
-`balena apps` → `fleets` | `APP NAME` → `NAME` | N/A
-`balena envs` | `APPLICATION` → `FLEET` | `appName` → `fleetName`
-`balena devices` | `APPLICATION NAME` → `FLEET` | `application_name` → `fleet_name`
-`balena device` | `APPLICATION NAME` → `FLEET` | N/A
+Command | Column/row header | JSON (CLI v12 with --v13 flag) | JSON (CLI v13)
+--- | --- | --- | ---
+`balena apps` → `fleets` | `APP NAME` → `NAME` | N/A | N/A
+`balena envs` | `APPLICATION` → `FLEET` | `appName` → `fleetName` | `fleetName` → `fleet`
+`balena devices` | `APPLICATION NAME` → `FLEET` | `application_name` → `fleet_name` | `fleet_name` → `fleet`
+`balena device` | `APPLICATION NAME` → `FLEET` | N/A | N/A
+
+**UPDATE:** In balena CLI v13, `fleetName` was further renamed `fleet` because the contents became the fleet slug in the format `'organization/fleetName'` rather than just the fleet's name without the organization. Sorry 
 
 > ⚠ Note  
 > (1) References to `'app'` or `'application'` (and capitalized variants) will be renamed to `'fleet'` in error messages as well, and this will affect more commands than the ones listed in these tables.  
