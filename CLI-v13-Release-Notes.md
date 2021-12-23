@@ -18,8 +18,6 @@
 
 * `balena os configure`: The deprecated `--device-api-key` option was removed.
 
-## Output format changes
-
 * `balena devices`: the JSON property `'application_name'` (or `'fleet_name'` in some v12 versions) was renamed to `'fleet'` AND its value is now the fleet slug in the format `'organization/fleetName'` (rather than just the fleet name without the organization).
 
 * `balena envs`: the JSON property `'appName'` (or `'fleetName'` in some v12 versions) was renamed to `'fleet'` AND its value is now the fleet slug in the format `'organization/fleetName'` (rather than just the fleet name without the organization).
