@@ -1,5 +1,9 @@
 # balena CLI v13.0.0 Release Notes
 
+balena CLI v13.0.0 is a maintenance release that focuses on removing several deprecated commands
+and flags, and completing the [Renaming of Applications to Fleets](Renaming-of-Applications-to-Fleets).
+Support for Node.js v10 is also removed, in line with balena SDK v16.
+
 ## Breaking changes
 
 * Node.js v10 is no longer supported. This is only relevant for users who choose to install the balena CLI through the [advanced npm installation method](https://github.com/balena-io/balena-cli/blob/master/INSTALL.md) (not recommended). Users who install the balena CLI through the graphical installers for Windows and macOS, or the standalone zip package for Linux, are not affected as those installers bundle in their own copy of Node.js.
